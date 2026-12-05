@@ -58,7 +58,7 @@
     <dependency>
       <groupId>org.xwiki.contrib</groupId>
       <artifactId>macro-job</artifactId>
-      <version>1.5</version>
+      <version>1.5.1</version>
     </dependency>
     <dependency>
       <groupId>org.xwiki.platform</groupId>
